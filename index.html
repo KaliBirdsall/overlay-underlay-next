@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overlay / Underlay: wipe away the paint</title>
+<meta name="description" content="An interactive mockup: wipe the paint off David's portrait of the Lavoisiers to uncover the hidden first version, using The Met's X-ray scans.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="page">
+  <div class="intro">
+    <p class="lab">Overlay / Underlay</p>
+    <h1>Uncover it yourself</h1>
+    <p class="lead">Wipe the paint off Jacques-Louis David's 1788 portrait of Antoine and Marie Anne Lavoisier to reveal the first version hidden beneath it.</p>
+    <p>In 2019, conservators at The Metropolitan Museum of Art used X-ray scans to find a very different first version under the surface: an extravagant feathered hat, tall shelves behind the couple and a much larger glass instrument. This mockup lets you uncover it with your own hand.</p>
+    <ul>
+      <li>Move your mouse over the painting, or drag a finger on a phone, to wipe the paint away.</li>
+      <li>Switch between the combined X-ray and the lead, mercury, iron and calcium scans.</li>
+      <li>Press play to hear the narration.</li>
+    </ul>
+    <p class="note">This is a design mockup that runs in the browser. It doesn't use the camera or AR yet. The goal is to connect it to image tracking on the real painting, so visitors can use it in the gallery.</p>
+    <p>Designed and built by Kali Birdsall with Claude, in plain HTML, CSS and JavaScript. <a href="https://kalibirdsall.com/overlay-underlay" target="_blank" rel="noopener">Read the full case study<svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" style="vertical-align:-1px;margin-left:3px"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr"> (opens in a new tab)</span></a></p>
+  </div>
+  <div class="stage">
+    <figure class="wp"><p class="lab try-it">Try it</p>
+            <div class="wp-phone">
+              <div class="wp-screen">
+                <div class="wp-status" aria-hidden="true"><span>9:41</span><i class="wp-island"></i><span class="wp-sys"><svg width="18" height="12" viewBox="0 0 18 12"><rect x="0" y="7.5" width="3.2" height="4.5" rx="1" fill="#141218"/><rect x="4.8" y="5" width="3.2" height="7" rx="1" fill="#141218"/><rect x="9.6" y="2.5" width="3.2" height="9.5" rx="1" fill="#141218"/><rect x="14.4" y="0" width="3.2" height="12" rx="1" fill="#141218" opacity=".28"/></svg><svg width="16" height="12" viewBox="0 0 16 12"><g fill="none" stroke="#141218" stroke-width="2" stroke-linecap="round"><path d="M1.7 4.6a9 9 0 0 1 12.6 0"/><path d="M4.4 7.4a5.1 5.1 0 0 1 7.2 0"/></g><circle cx="8" cy="10.3" r="1.5" fill="#141218"/></svg><svg width="27" height="13" viewBox="0 0 27 13"><rect x=".6" y=".6" width="22.8" height="11.8" rx="3.4" fill="none" stroke="#141218" stroke-width="1.2" opacity=".4"/><rect x="2.3" y="2.3" width="19.4" height="8.4" rx="2" fill="#141218"/><path d="M25 4.3v4.4c.9-.3 1.5-1.2 1.5-2.2s-.6-1.9-1.5-2.2z" fill="#141218" opacity=".45"/></svg></span></div>
+                <div class="wp-chip" aria-hidden="true"><i class="wp-dot"></i>Painting found</div>
+                <div class="wp-art" data-wp-art role="img" aria-label="The Lavoisier portrait in its gilded frame. Moving the pointer over it wipes the paint away to show the X-ray of the first version underneath.">
+                  <img class="wp-under" data-wp-under src="images/wipe-under.webp" alt="" width="640" height="896">
+                  <canvas class="wp-top" data-wp-top aria-hidden="true"></canvas>
+                  <div class="wp-hint" data-wp-hint aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 013 0V10m0-1.5a1.5 1.5 0 013 0V11m0-1a1.5 1.5 0 013 0v4.5a6 6 0 01-6 6h-.6a6 6 0 01-4.6-2.2L4.6 14.4a1.5 1.5 0 012.3-1.9L9 15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Wipe to uncover</div>
+                </div>
+                <canvas class="wp-fx" data-wp-fx aria-hidden="true"></canvas>
+                <div class="wp-panel">
+                  <div class="wp-scans" role="group" aria-label="Choose a scan"><button type="button" class="wp-scan" data-wp-scan="combined" data-src="images/wipe-under.webp" aria-pressed="true">Combined</button><button type="button" class="wp-scan" data-wp-scan="lead" data-src="images/wipe-lead.webp" aria-pressed="false">Lead</button><button type="button" class="wp-scan" data-wp-scan="mercury" data-src="images/wipe-mercury.webp" aria-pressed="false">Mercury</button><button type="button" class="wp-scan" data-wp-scan="iron" data-src="images/wipe-iron.webp" aria-pressed="false">Iron</button><button type="button" class="wp-scan" data-wp-scan="calcium" data-src="images/wipe-calcium.webp" aria-pressed="false">Calcium</button></div>
+                  <p class="wp-cap" data-wp-cap>Take a moment to look at this portrait of Antoine and Marie Anne Lavoisier, painted in 1788.</p>
+                  <div class="wp-row">
+                    
+                    <button type="button" class="wp-play" data-wp-play aria-label="Play narration, 2 and a half minutes" title="Play narration" aria-pressed="false"><svg class="wp-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="3"/><circle data-wp-ring cx="24" cy="24" r="21" fill="none" stroke="#FF6B7A" stroke-width="3" stroke-linecap="round" stroke-dasharray="131.95" stroke-dashoffset="131.95" transform="rotate(-90 24 24)"/></svg><svg class="wp-ico wp-i-play" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6L12.8 8z" fill="currentColor"/></svg><svg class="wp-ico wp-i-pause" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 3h2.4v10H4.5zM9.1 3h2.4v10H9.1z" fill="currentColor"/></svg></button><div class="wp-meter"><span class="wp-ml">Uncovered <b data-wp-pct>0%</b></span><span class="wp-bar"><i data-wp-bar></i></span></div>
+                    <button type="button" class="wp-ib" data-wp-all aria-label="Wipe away all the paint" title="Wipe it all away"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 20h-10.5l-4.2-4.3a1 1 0 010-1.4l10-10a1 1 0 011.4 0l5 5a1 1 0 010 1.4L11.5 20M18 13.3L11.7 7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                    <button type="button" class="wp-ib" data-wp-reset aria-label="Restore the painting" title="Restore the painting"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 108-8 8.2 8.2 0 00-5.7 2.4L4 8.7M4 4v4.7h4.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="sr" aria-live="polite" aria-atomic="true" data-wp-live></p>
+            <figcaption class="ou-cap">Move your mouse over the painting to wipe it away. On a phone, drag your finger.</figcaption>
+          </figure>
+  </div>
+</main>
+<footer>
+  <p>An independent project, not affiliated with or endorsed by The Metropolitan Museum of Art.</p>
+  <p><b>The painting:</b> Jacques Louis David, <i>Antoine Laurent Lavoisier (1743–1794) and Marie Anne Lavoisier (Marie Anne Pierrette Paulze, 1758–1836)</i>, 1788. Oil on canvas. The Metropolitan Museum of Art, New York, Purchase, Mr. and Mrs. Charles Wrightsman Gift, in honor of Everett Fahy, 1977 (1977.10).</p>
+  <p><b>The scans:</b> Elemental distribution maps obtained by macro X-ray fluorescence (MA-XRF). Department of Scientific Research and Department of Paintings Conservation, The Metropolitan Museum of Art, New York. Originally published by S.A. Centeno, D. Mahon, F. Carò and D. Pullins, <i>Heritage Science</i> (Springer Open), 2021. <a href="https://doi.org/10.1186/s40494-021-00551-y" target="_blank" rel="noopener">Read the paper<svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" style="vertical-align:-1px;margin-left:3px"><path d="M4 12L12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr"> (opens in a new tab)</span></a></p>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
