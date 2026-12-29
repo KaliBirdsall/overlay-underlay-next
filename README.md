@@ -24,7 +24,7 @@ This is a design mockup that runs in the browser. It doesn't use the camera or A
 
 ## How it's built
 
-I built this with vibe coding: I designed the experience and directed the build, and wrote the code with Claude (Anthropic's AI assistant).
+I designed this and built it with Claude writing the code.
 
 - Plain HTML, CSS and JavaScript. No frameworks, no build step and no libraries.
 - The painting is drawn on an HTML canvas over the X-ray image. Wiping erases canvas pixels along the pointer's path.
