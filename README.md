@@ -1,6 +1,6 @@
 # Overlay / Underlay: Uncover it yourself
 
-An interactive mockup that lets you wipe the paint off Jacques-Louis David's 1788 portrait of Antoine and Marie Anne Lavoisier to uncover the first version hidden beneath it.
+An interactive mockup that lets you wipe the paint off Jacques-Louis David's 1788 portrait of Antoine and Marie-Anne Lavoisier to uncover the first version hidden beneath it.
 
 **[Try it live](https://kalibirdsall.github.io/overlay-underlay-next/)**
 
@@ -47,7 +47,7 @@ audio/            the narration
 
 An independent project, not affiliated with or endorsed by The Metropolitan Museum of Art.
 
-- **The painting:** Jacques Louis David, *Antoine Laurent Lavoisier (1743–1794) and Marie Anne Lavoisier (Marie Anne Pierrette Paulze, 1758–1836)*, 1788. Oil on canvas. The Metropolitan Museum of Art, New York, Purchase, Mr. and Mrs. Charles Wrightsman Gift, in honor of Everett Fahy, 1977 (1977.10).
+- **The painting:** Jacques-Louis David, *Antoine-Laurent Lavoisier (1743–1794) and Marie-Anne Lavoisier (Marie-Anne Pierrette Paulze, 1758–1836)*, 1788. Oil on canvas. The Metropolitan Museum of Art, New York, Purchase, Mr. and Mrs. Charles Wrightsman Gift, in honor of Everett Fahy, 1977 (1977.10).
 - **The X-ray and element maps:** Elemental distribution maps obtained by macro X-ray fluorescence (MA-XRF). Department of Scientific Research and Department of Paintings Conservation, The Metropolitan Museum of Art, New York. Originally published by S.A. Centeno, D. Mahon, F. Carò and D. Pullins, "Discovering the evolution of Jacques-Louis David's portrait of Antoine-Laurent and Marie-Anne Pierrette Paulze Lavoisier," *Heritage Science* 9 (2021). https://doi.org/10.1186/s40494-021-00551-y
 
 Design, code and narration by Kali Birdsall.

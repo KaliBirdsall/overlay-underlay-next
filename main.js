@@ -13,7 +13,7 @@
       const img = new Image(); img.src = 'images/wipe-top.webp';
       const tc = top.getContext('2d', { willReadFrequently: true }), xc = fx.getContext('2d');
       let W = 0, H = 0, FW = 0, FH = 0, dpr = 1, ready = false, raf = 0, vis = false, parts = [], last = null, pct = 0, said = 0, playing = false, t0 = 0, pos = 0, ci = 0, sweep = null;
-      const lines = ['Take a moment to look at this portrait of Antoine and Marie Anne Lavoisier, painted in 1788.', 'In 2019, scans revealed a different first version hidden beneath the surface.', 'Marie Anne once wore an extravagant hat with ribbons and flowers.', 'Tall shelves stood behind them, later painted out.', 'This is the portrait David painted first, hidden for more than 230 years.'], steps = [0, .03, .25, .55, .95];
+      const lines = ['Take a moment to look at this portrait of Antoine and Marie-Anne Lavoisier, painted in 1788.', 'In 2019, scans revealed a different first version hidden beneath the surface.', 'Marie-Anne once wore an extravagant hat with ribbons and flowers.', 'Tall shelves stood behind them, later painted out.', 'This is the portrait David painted first, hidden for more than 230 years.'], steps = [0, .03, .25, .55, .95];
       const fit = () => {
         dpr = Math.min(2, window.devicePixelRatio || 1); W = art.clientWidth; H = art.clientHeight; FW = el.clientWidth; FH = el.clientHeight;
         const scr = fx.parentNode; fx.width = scr.clientWidth * dpr; fx.height = scr.clientHeight * dpr;
