@@ -8,7 +8,7 @@ An interactive mockup that lets you wipe the paint off Jacques-Louis David's 178
 
 ## The idea
 
-In 2019, conservators at The Metropolitan Museum of Art used macro X-ray fluorescence scans to find a very different first version under the surface of this painting: an extravagant feathered hat, tall shelves behind the couple and a much larger glass instrument. Visitors standing in front of the painting have no way to see any of it.
+In 2019, conservators at The Metropolitan Museum of Art used macro X-ray fluorescence scans to find a very different first version under the surface of this painting: an extravagant feathered hat, tall shelves behind the couple and a different set of objects around them. Visitors standing in front of the painting have no way to see any of it.
 
 This project is the next iteration of my AR prototype, Overlay / Underlay. The first prototype was marker-based AR built with A-Frame and AR.js: point your phone at a marker and the X-ray appears over the painting. This version redesigns the experience so visitors uncover the hidden layer with their own hand.
 
@@ -17,7 +17,7 @@ This project is the next iteration of my AR prototype, Overlay / Underlay. The f
 - **Wipe the paint away.** Move your mouse over the painting, or drag a finger on a phone. The paint flakes off in fine flecks and sparkles as you go.
 - **Compare five scans.** Switch between the combined X-ray and the separate lead, mercury, iron and calcium maps, each with a short note on what it shows.
 - **Follow the story.** Captions change as you uncover more of the painting, and a meter shows how much you've revealed.
-- **Listen.** Press play to hear my narration of the painting's story.
+- **Listen.** Press play to hear my narration of the painting's story. When it reaches the X-ray, the paint sweeps away by itself.
 - **Use it however you browse.** One button uncovers the whole painting and another restores it. Everything works from a keyboard, progress is announced to screen readers, and reduced motion turns the flecks off.
 
 This is a design mockup that runs in the browser. It doesn't use the camera or AR yet. The next step is to connect it to image tracking on the real painting, so visitors can use it in the gallery.

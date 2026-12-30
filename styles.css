@@ -75,3 +75,5 @@ footer p{margin:0 0 8px;max-width:120ch}
 .wp-scan[aria-pressed="true"]:hover{color:#141218}
 .wp-scan:focus-visible{outline:2px solid #fff;outline-offset:1px}
 .intro .lab{margin:0;color:#4A5DE4}
+
+.wp-sl{margin:0 4px 7px;font-size:11.5px;line-height:1.3;color:#fff;text-wrap:balance}

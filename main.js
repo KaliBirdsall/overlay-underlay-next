@@ -60,9 +60,11 @@
       const kick = () => { if (!raf && vis) raf = requestAnimationFrame(tick); };
       
       const snd = new Audio(); snd.preload = 'none'; snd.src = 'audio/narration.mp3';
-      const setPlay = (on) => { play.setAttribute('aria-pressed', on ? 'true' : 'false'); play.setAttribute('aria-label', on ? 'Pause narration' : 'Play narration, 2 and a half minutes'); play.title = on ? 'Pause narration' : 'Play narration'; };
+      const setPlay = (on) => { play.setAttribute('aria-pressed', on ? 'true' : 'false'); play.setAttribute('aria-label', on ? 'Pause narration' : 'Play narration, about 2 and a half minutes'); play.title = on ? 'Pause narration' : 'Play narration'; };
       const onPlay = () => { tried(); if (snd.paused) { const pr = snd.play(); setPlay(true); if (pr && pr.catch) pr.catch(() => setPlay(false)); } else { snd.pause(); setPlay(false); } };
-      const onTime = () => { const d = snd.duration || 155; ring.setAttribute('stroke-dashoffset', String(131.95 * (1 - Math.min(1, snd.currentTime / d)))); };
+      // when the narration says "As you can see from the X-ray…" (50.4s), the paint sweeps away by itself if it's still mostly covered
+      let xDone = false; const X_AT = 50.4;
+      const onTime = () => { const d = snd.duration || 141; ring.setAttribute('stroke-dashoffset', String(131.95 * (1 - Math.min(1, snd.currentTime / d)))); const t = snd.currentTime; if (t < X_AT - 1) xDone = false; else if (!xDone && t >= X_AT && t < X_AT + 4) { xDone = true; if (ready && !sweep && pct < .5) reveal(true); } };
       const onEnd = () => { setPlay(false); snd.currentTime = 0; ring.setAttribute('stroke-dashoffset', '131.95'); };
       snd.addEventListener('timeupdate', onTime); snd.addEventListener('ended', onEnd);
       const reveal = (showEnd) => { hint.classList.add('gone'); if (showEnd) capTo(lines.length - 1); else { clearTimeout(capTm); capTm = 0; goal = ci = lines.length - 1; capT = performance.now(); } if (still) { tc.save(); tc.globalCompositeOperation = 'destination-out'; tc.fillRect(CL * top.width, CT * top.height, (CR - CL) * top.width, (CB - CT) * top.height); tc.restore(); measure(); } else { last = null; sweep = { t0: performance.now() }; kick(); } };
