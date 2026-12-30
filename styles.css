@@ -25,7 +25,7 @@ footer p{margin:0 0 8px;max-width:120ch}
 .try-it:not(.tried){animation:vcPulse 2.2s ease-out infinite}
 .try-it.tried{background:transparent;color:var(--blue);padding:0;min-height:0}
 @media (prefers-reduced-motion: reduce){.try-it{animation:none !important}}
-.wp{width:100%;max-width:340px;position:relative}
+.wp{width:100%;max-width:362px;flex:0 1 362px;margin:0;position:relative}
 .try-it{display:inline-flex;align-items:center;min-height:28px;padding:0 13px;border-radius:999px;background:var(--blue);color:#fff;transition:background .3s,color .3s}
 .try-it:not(.tried){animation:vcPulse 2.2s ease-out infinite}
 .try-it.tried{background:transparent;color:var(--blue);padding:0;min-height:0}
